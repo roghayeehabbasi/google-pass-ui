@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>فرم تماس با ما</title>
+</head>
+<body style="font-family: Tahoma; direction: rtl; padding: 20px;">
+
+    <h2>ارتباط با پشتیبانی</h2>
+    <form>
+        <label>نام و نام خانوادگی:</label><br>
+        <input type="text" name="name" style="width: 300px; padding: 5px;" required><br><br>
+
+        <label>ایمیل:</label><br>
+        <input type="email" name="email" style="width: 300px; padding: 5px;" required><br><br>
+
+        <label>موضوع پیام:</label><br>
+        <select name="subject" style="width: 310px; padding: 5px;">
+            <option value="support">پشتیبانی فنی</option>
+            <option value="suggestion">پیشنهاد و انتقاد</option>
+            <option value="other">سایر موارد</option>
+        </select><br><br>
+
+        <label>متن پیام:</label><br>
+        <textarea name="message" rows="5" style="width: 300px; padding: 5px;"></textarea><br><br>
+
+        <input type="submit" value="ارسال پیام" style="background-color: green; color: white; padding: 10px 20px; border: none; cursor: pointer;">
+    </form>
+
+</body>
+</html>

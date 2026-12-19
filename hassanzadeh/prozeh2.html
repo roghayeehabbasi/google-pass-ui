@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>دوره آموزش برنامه‌نویسی</title>
+    <style>
+        body {
+            font-family: Tahoma, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #eef2f5;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            text-align: right;
+        }
+
+        h1 {
+            color: #2c3e50;
+            text-align: center;
+        }
+
+        .slogan {
+            text-align: center;
+            color: #e74c3c;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        img {
+            width: 100%;
+            max-height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+
+        th,
+        td {
+            border: 1px solid #bdc3c7;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #34495e;
+            color: white;
+        }
+
+        form {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            background: #ecf0f1;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        input,
+        select {
+            padding: 10px;
+            border: 1px solid #bdc3c7;
+            border-radius: 5px;
+            font-family: inherit;
+        }
+
+        button {
+            padding: 12px;
+            background-color: #2980b9;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .btn-link {
+            display: inline-block;
+            margin-top: 10px;
+            color: #2980b9;
+            text-decoration: none;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- تیتر جذاب و شعار -->
+        <h1>دوره جامع برنامه‌نویسی وب (HTML)</h1>
+        <p class="slogan">آینده خود را با کدنویسی بسازید!</p>
+
+        <!-- پاراگراف توضیحات -->
+        <p>در این دوره از صفر تا صد طراحی وب‌سایت را یاد می‌گیرید. این دوره به صورت پروژه‌محور طراحی شده و شما را برای
+            ورود به بازار کار آماده می‌کند.</p>
+
+        <!-- عکس مرتبط -->
+        <img src="https://via.placeholder.com/800x300" alt="بنر دوره برنامه‌نویسی">
+
+        <!-- لیست نقطه‌ای -->
+        <h3>آنچه در این دوره یاد خواهید گرفت:</h3>
+        <ul>
+            <li>اصول پایه و ساختار HTML</li>
+            <li>طراحی صفحات واکنش‌گرا (Responsive)</li>
+            <li>استفاده از تگ‌های فرم و جداول</li>
+            <li>کار با فایل‌های چندرسانه‌ای در وب</li>
+        </ul>
+
+        <!-- لینک دانلود -->
+        <a href="#" class="btn-link">📥 دانلود سرفصل‌های دوره (PDF)</a>
+
+        <!-- جدول قیمت‌گذاری -->
+        <h3 style="margin-top: 30px;">تعرفه‌های دوره</h3>
+        <table>
+            <tr>
+                <th>پکیج</th>
+                <th>مدت زمان</th>
+                <th>قیمت (تومان)</th>
+            </tr>
+            <tr>
+                <td>پایه (ضبط شده)</td>
+                <td>۲۰ ساعت</td>
+                <td>۱,۵۰۰,۰۰۰</td>
+            </tr>
+            <tr>
+                <td>حرفه‌ای (آنلاین + پشتیبانی)</td>
+                <td>۴۰ ساعت</td>
+                <td>۳,۰۰۰,۰۰۰</td>
+            </tr>
+        </table>
+
+        <!-- فرم ثبت‌نام -->
+        <h3>فرم ثبت‌نام در دوره</h3>
+        <form action="#">
+            <input type="text" name="fullname" placeholder="نام و نام خانوادگی" required>
+            <input type="tel" name="phone" placeholder="شماره تماس" required>
+            <select name="course_type">
+                <option value="basic">پکیج پایه</option>
+                <option value="pro">پکیج حرفه‌ای</option>
+            </select>
+            <button type="submit">ثبت‌نام و پرداخت</button>
+        </form>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <title>تور گردشگری تبریز</title>
+    <style>
+        body {
+            font-family: Tahoma, sans-serif;
+            background-color: #f0f8ff;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+        }
+
+        h1 {
+            text-align: center;
+            color: #0056b3;
+        }
+
+        img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 8px;
+            margin-bottom: 20px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background-color: #f9f9f9;
+        }
+
+        th,
+        td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+
+        th {
+            background-color: #0056b3;
+            color: white;
+        }
+
+        form {
+            background-color: #e9ecef;
+            padding: 20px;
+            border-radius: 8px;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        input[type="text"],
+        select {
+            padding: 10px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        button {
+            padding: 12px;
+            background-color: #28a745;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>تور ۳ روزه گردشگری تبریز</h1>
+
+        <!-- عکس جاذبه‌ها -->
+        <img src="https://via.placeholder.com/800x300" alt="عکس شهر تبریز">
+
+        <!-- پاراگراف توضیحی -->
+        <p>تبریز، شهر اولین‌ها و پایتخت گردشگری ایران، منتظر شماست. در این تور ۳ روزه از بازار تاریخی تبریز،
+            مقبره‌الشعرا، و روستای زیبای کندوان دیدن خواهید کرد. سفری پر از خاطره و آرامش را با ما تجربه کنید.</p>
+
+        <!-- لیست مرتب برنامه‌ها -->
+        <h3>برنامه سفر:</h3>
+        <ol>
+            <li><b>روز اول:</b> ورود به تبریز، اسکان در هتل، بازدید از بازار تاریخی و مسجد کبود.</li>
+            <li><b>روز دوم:</b> بازدید از روستای صخره‌ای کندوان و آبگرم‌های طبیعی.</li>
+            <li><b>روز سوم:</b> خرید سوغات، بازدید از مقبره‌الشعرا و بازگشت.</li>
+        </ol>
+
+        <!-- جدول امکانات تور -->
+        <h3>امکانات و هزینه‌ها:</h3>
+        <table>
+            <tr>
+                <th>هتل</th>
+                <th>وعده‌های غذایی</th>
+                <th>وسیله نقلیه</th>
+                <th>هزینه کل (تومان)</th>
+            </tr>
+            <tr>
+                <td>هتل ۴ ستاره</td>
+                <td>صبحانه و ناهار</td>
+                <td>اتوبوس VIP</td>
+                <td>۴,۵۰۰,۰۰۰</td>
+            </tr>
+        </table>
+
+        <!-- فرم رزرو تور -->
+        <h3>فرم رزرو تور:</h3>
+        <form action="#">
+            <input type="text" name="fullname" placeholder="نام و نام خانوادگی" required>
+
+            <label>جنسیت:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="gender" value="male"> مرد</label>
+                <label><input type="radio" name="gender" value="female"> زن</label>
+            </div>
+
+            <label>شهر مبدأ:</label>
+            <select name="origin_city">
+                <option value="tehran">تهران</option>
+                <option value="isfahan">اصفهان</option>
+                <option value="mashhad">مشهد</option>
+                <option value="shiraz">شیراز</option>
+            </select>
+
+            <label style="display: flex; align-items: center; gap: 10px;">
+                <input type="checkbox" name="insurance" value="yes"> خرید بیمه مسافرتی (توصیه می‌شود)
+            </label>
+
+            <button type="submit">ثبت‌نام نهایی</button>
+        </form>
+    </div>
+</body>
+
+</html>

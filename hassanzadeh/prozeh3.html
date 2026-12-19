@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>منوی کافه رستوران</title>
+    <style>
+        body { font-family: Tahoma, sans-serif; background-color: #fafafa; padding: 20px; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px #ddd; }
+        h1, h2 { text-align: center; color: #d35400; }
+        .welcome { text-align: center; color: #555; }
+        .menu-images { display: flex; justify-content: space-around; margin: 20px 0; flex-wrap: wrap; gap: 10px;}
+        .menu-images img { width: 200px; height: 150px; object-fit: cover; border-radius: 8px; }
+        table { width: 100%; border-collapse: collapse; margin-bottom: 30px; }
+        th, td { border-bottom: 1px solid #eee; padding: 12px; text-align: right; }
+        th { background-color: #f39c12; color: white; }
+        form { display: flex; flex-direction: column; gap: 15px; background: #fdf2e9; padding: 20px; border-radius: 8px; }
+        input[type="text"], input[type="number"] { padding: 10px; border: 1px solid #ccc; border-radius: 4px; }
+        .radio-group { display: flex; gap: 20px; }
+        button { padding: 12px; background-color: #d35400; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>کافه رستوران سنتی</h1>
+        <p class="welcome">به کافه ما خوش آمدید! لذت یک وعده غذایی عالی را تجربه کنید.</p>
+
+        <!-- عکس‌های آیتم‌های پرفروش -->
+        <div class="menu-images">
+            <img src="https://via.placeholder.com/200x150" alt="کباب کوبیده">
+            <img src="https://via.placeholder.com/200x150" alt="پیتزا مخصوص">
+            <img src="https://via.placeholder.com/200x150" alt="کیک شکلاتی">
+        </div>
+
+        <!-- لیست دسته‌بندی‌ها -->
+        <h2>دسته‌بندی منو</h2>
+        <ul>
+            <li>نوشیدنی‌ها (چای، قهوه، شیک)</li>
+            <li>غذاهای اصلی (کباب، پیتزا، پاستا)</li>
+            <li>دسرها و کیک‌ها</li>
+        </ul>
+
+        <!-- جدول غذاها -->
+        <h2>جدول قیمت‌ها</h2>
+        <table>
+            <tr>
+                <th>نام غذا / نوشیدنی</th>
+                <th>ترکیبات</th>
+                <th>قیمت (تومان)</th>
+            </tr>
+            <tr>
+                <td>کباب کوبیده</td>
+                <td>گوشت چرخ‌کرده، برنج، گوجه، کره</td>
+                <td>۲۵۰,۰۰۰</td>
+            </tr>
+            <tr>
+                <td>پیتزا پپرونی</td>
+                <td>خمیر تازه، پنیر موزارلا، سوسیس پپرونی</td>
+                <td>۳۲۰,۰۰۰</td>
+            </tr>
+            <tr>
+                <td>کیک شکلاتی</td>
+                <td>کاکائو، خامه، شکلات تلخ</td>
+                <td>۸۰,۰۰۰</td>
+            </tr>
+        </table>
+
+        <!-- فرم سفارش آنلاین -->
+        <h2>ثبت سفارش آنلاین</h2>
+        <form action="#">
+            <input type="text" name="customer_name" placeholder="نام مشتری" required>
+            <input type="text" name="table_or_address" placeholder="شماره میز یا آدرس دقیق" required>
+            
+            <label>نوع سرویس:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="service" value="dine-in" checked> حضوری</label>
+                <label><input type="radio" name="service" value="takeaway"> بیرون‌بر</label>
+            </div>
+            
+            <button type="submit">ثبت نهایی سفارش</button>
+        </form>
+    </div>
+</body>
+</html>

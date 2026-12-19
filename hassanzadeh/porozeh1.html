@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>رزومه شخصی من</title>
+    <style>
+        body { font-family: Tahoma, sans-serif; margin: 30px; background-color: #f9f9f9; }
+        .container { max-width: 800px; margin: auto; background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        img { border-radius: 50%; width: 150px; height: 150px; object-fit: cover; display: block; margin: 0 auto; }
+        h1, h2, h3 { text-align: center; color: #333; }
+        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
+        th, td { border: 1px solid #ddd; padding: 8px; text-align: center; }
+        th { background-color: #f2f2f2; }
+        form { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+        input, textarea { padding: 10px; border: 1px solid #ccc; border-radius: 4px; font-family: inherit; }
+        button { padding: 10px; background-color: #4CAF50; color: white; border: none; border-radius: 4px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- عکس پرسنلی -->
+        <img src="https://via.placeholder.com/150" alt="عکس پرسنلی">
+        
+        <!-- تیترها -->
+        <h1>علی رضایی</h1>
+        <h2>برنامه‌نویس وب</h2>
+        <h3>متخصص فرانت‌اند</h3>
+        
+        <!-- پاراگراف بیوگرافی -->
+        <p>سلام! من علی هستم، یک برنامه‌نویس علاقه‌مند به یادگیری تکنولوژی‌های جدید. در حال حاضر روی توسعه رابط کاربری وب‌سایت‌ها تمرکز دارم و به خلق تجربه‌های کاربری عالی علاقه دارم.</p>
+        
+        <!-- لیست نامرتب مهارت‌ها -->
+        <h3>مهارت‌ها</h3>
+        <ul>
+            <li>HTML</li>
+            <li>C++</li>
+            <li>کار با کامپیوتر و آفیس</li>
+        </ul>
+
+        <!-- لیست مرتب سوابق تحصیلی/شغلی -->
+        <h3>سوابق تحصیلی</h3>
+        <ol>
+            <li>کارشناسی مهندسی کامپیوتر - دانشگاه تهران (۱۳۹۸ تا ۱۴۰۲)</li>
+            <li>دیپلم ریاضی و فیزیک - دبیرستان شهید بهشتی (۱۳۹۴ تا ۱۳۹۸)</li>
+        </ol>
+
+        <!-- جدول معدل -->
+        <h3>جزئیات تحصیلی</h3>
+        <table>
+            <tr>
+                <th>مدرک تحصیلی</th>
+                <th>معدل</th>
+                <th>سال فارغ‌التحصیلی</th>
+            </tr>
+            <tr>
+                <td>کارشناسی</td>
+                <td>۱۸.۵</td>
+                <td>۱۴۰۲</td>
+            </tr>
+            <tr>
+                <td>دیپلم</td>
+                <td>۱۹.۲</td>
+                <td>۱۳۹۸</td>
+            </tr>
+        </table>
+
+        <!-- فرم تماس -->
+        <h3>ارتباط با من</h3>
+        <form action="#">
+            <input type="text" name="name" placeholder="نام شما" required>
+            <input type="email" name="email" placeholder="ایمیل شما" required>
+            <textarea name="message" rows="4" placeholder="پیام شما..." required></textarea>
+            <button type="submit">ارسال پیام</button>
+        </form>
+    </div>
+</body>
+</html>

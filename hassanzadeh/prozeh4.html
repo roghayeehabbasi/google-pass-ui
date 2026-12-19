@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>پورتفولیو برنامه‌نویس</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, sans-serif; margin: 0; background-color: #282c34; color: #abb2bf; }
+        nav { background-color: #21252b; padding: 15px; text-align: center; }
+        nav a { color: #61afef; margin: 0 15px; text-decoration: none; font-weight: bold; }
+        nav a:hover { color: #98c379; }
+        .container { max-width: 900px; margin: 30px auto; padding: 20px; background-color: #21252b; border-radius: 8px; box-shadow: 0 4px 10px rgba(0,0,0,0.5); }
+        .about { display: flex; align-items: center; gap: 20px; margin-bottom: 30px; }
+        .about img { width: 150px; height: 150px; border-radius: 50%; border: 3px solid #61afef; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #3e4451; padding: 12px; text-align: center; }
+        th { background-color: #2c313a; color: #e5c07b; }
+        .status { color: #98c379; }
+        form { display: flex; flex-direction: column; gap: 10px; margin-top: 20px; }
+        input, textarea { padding: 10px; background-color: #2c313a; border: 1px solid #3e4451; color: white; border-radius: 4px; }
+        button { padding: 10px; background-color: #61afef; color: black; border: none; font-weight: bold; border-radius: 4px; cursor: pointer; }
+        .social-links a { color: #e06c75; margin-left: 10px; text-decoration: none; }
+    </style>
+</head>
+<body>
+    <!-- منوی ناوبری -->
+    <nav>
+        <a href="#home">خانه</a>
+        <a href="#projects">پروژه‌ها</a>
+        <a href="#about">درباره من</a>
+        <a href="#contact">تماس</a>
+    </nav>
+
+    <div class="container">
+        <!-- بخش درباره من -->
+        <section id="about" class="about">
+            <img src="https://via.placeholder.com/150" alt="عکس برنامه‌نویس">
+            <div>
+                <h2 style="margin-top:0; color:#e5c07b;">درباره من</h2>
+                <p>من یک توسعه‌دهنده وب هستم که عاشق حل مسائل پیچیده با کد هستم. در اینجا می‌توانید نمونه‌کارهای من را مشاهده کنید و با من در ارتباط باشید.</p>
+            </div>
+        </section>
+
+        <!-- جدول پروژه‌ها -->
+        <section id="projects">
+            <h2 style="color:#e5c07b;">پروژه‌های من</h2>
+            <table>
+                <tr>
+                    <th>نام پروژه</th>
+                    <th>زبان برنامه‌نویسی</th>
+                    <th>وضعیت</th>
+                </tr>
+                <tr>
+                    <td>سایت فروشگاهی</td>
+                    <td>HTML, CSS, JS</td>
+                    <td class="status">تکمیل‌شده</td>
+                </tr>
+                <tr>
+                    <td>بازی دوز (Tic-Tac-Toe)</td>
+                    <td>C++</td>
+                    <td class="status">تکمیل‌شده</td>
+                </tr>
+                <tr>
+                    <td>سیستم مدیریت کتابخانه</td>
+                    <td>C++ / HTML</td>
+                    <td style="color:#e5c07b;">در حال انجام</td>
+                </tr>
+            </table>
+        </section>
+
+        <!-- لیست علاقه‌مندی‌ها -->
+        <h2 style="color:#e5c07b;">علاقه‌مندی‌ها و ابزارها</h2>
+        <ul>
+            <li>ابزارها: VS Code, Git, Figma</li>
+            <li>علاقه‌مندی‌ها: هوش مصنوعی، طراحی UI/UX، حل چالش‌های الگوریتمی</li>
+        </ul>
+
+        <!-- لینک‌های ارتباطی -->
+        <h2 style="color:#e5c07b;">ارتباط با من</h2>
+        <div class="social-links">
+            <a href="https://github.com/">گیت‌هاب</a> | 
+            <a href="https://linkedin.com/">لینکدین</a> | 
+            <a href="mailto:email@example.com">ایمیل</a>
+        </div>
+
+        <!-- فرم پیشنهادات -->
+        <form action="#">
+            <textarea name="feedback" rows="3" placeholder="نظر یا پیشنهاد خود را بنویسید..." required></textarea>
+            <button type="submit">ارسال نظر</button>
+        </form>
+    </div>
+</body>
+</html>
