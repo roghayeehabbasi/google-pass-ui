@@ -1,0 +1,1002 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مه‌رو | فروشگاه زیبایی و مراقبت</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <style>
+    :root {
+      --pink: #e83e83;
+      --dark-pink: #bd2464;
+      --light-pink: #fff0f6;
+      --soft-pink: #fce1ec;
+      --text: #37313a;
+      --gray: #77717a;
+      --white: #fff;
+      --border: #f0dce5;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Vazirmatn", sans-serif;
+      background: #fffafd;
+      color: var(--text);
+      line-height: 1.9;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    /* نوار بالای سایت */
+
+    .top-bar {
+      background: var(--dark-pink);
+      color: white;
+      text-align: center;
+      padding: 7px;
+      font-size: 12px;
+    }
+
+    /* سربرگ */
+
+    header {
+      background: white;
+      box-shadow: 0 3px 15px rgba(180, 60, 110, .07);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 78px;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--pink);
+      font-size: 29px;
+      font-weight: 800;
+    }
+
+    .logo small {
+      display: block;
+      color: var(--gray);
+      font-size: 10px;
+      font-weight: 400;
+      text-align: center;
+      margin-top: -8px;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 25px;
+      font-size: 14px;
+      color: #514952;
+    }
+
+    .nav-links a:hover {
+      color: var(--pink);
+    }
+
+    .cart-button {
+      border: none;
+      background: var(--pink);
+      color: white;
+      padding: 9px 17px;
+      border-radius: 25px;
+      font-size: 13px;
+    }
+
+    .cart-button:hover {
+      background: var(--dark-pink);
+    }
+
+    .hero {
+      background: linear-gradient(120deg, #ffe2ed, #fff5f9 65%, #fbd4e5);
+      padding: 75px 0;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr;
+      align-items: center;
+      gap: 35px;
+    }
+
+    .hero-text .small-title {
+      color: var(--dark-pink);
+      font-size: 14px;
+      font-weight: 700;
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 5vw, 48px);
+      color: #9d2458;
+      line-height: 1.5;
+      margin: 12px 0;
+    }
+
+    .hero p {
+      color: #65545e;
+      font-size: 15px;
+      max-width: 570px;
+    }
+
+    .main-button {
+      display: inline-block;
+      background: var(--pink);
+      color: white;
+      padding: 11px 25px;
+      border-radius: 8px;
+      margin-top: 24px;
+      font-size: 14px;
+      border: none;
+      transition: .2s;
+    }
+
+    .main-button:hover {
+      background: var(--dark-pink);
+      transform: translateY(-2px);
+    }
+
+    .hero-art {
+      min-height: 280px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .beauty-circle {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      background: #f6a8c9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 105px;
+      box-shadow: 0 15px 35px rgba(200, 50, 110, .15);
+      border: 12px solid rgba(255, 255, 255, .65);
+    }
+
+    .features {
+      padding: 28px 0;
+      background: white;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      text-align: center;
+    }
+
+    .feature-item {
+      color: var(--gray);
+      font-size: 13px;
+    }
+
+    .feature-item strong {
+      display: block;
+      color: var(--dark-pink);
+      font-size: 15px;
+    }
+
+    .section {
+      padding: 70px 0;
+    }
+
+    .section-title {
+      text-align: center;
+      margin-bottom: 35px;
+    }
+
+    .section-title span {
+      color: var(--pink);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .section-title h2 {
+      font-size: 27px;
+      margin: 5px 0;
+    }
+
+    .section-title p {
+      font-size: 13px;
+      color: var(--gray);
+    }
+
+    .categories {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 17px;
+    }
+
+    .category {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 23px 10px;
+      text-align: center;
+      transition: .2s;
+    }
+
+    .category:hover {
+      background: var(--light-pink);
+      transform: translateY(-4px);
+    }
+
+    .category .emoji {
+      font-size: 35px;
+      display: block;
+      margin-bottom: 7px;
+    }
+
+    .category h3 {
+      font-size: 14px;
+    }
+
+    .products-section {
+      background: #fff3f8;
+    }
+
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+
+    .product-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      overflow: hidden;
+      transition: .2s;
+    }
+
+    .product-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(180, 60, 110, .09);
+    }
+
+    .product-image {
+      height: 175px;
+      background: linear-gradient(140deg, #ffe2ed, #f9c5db);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 65px;
+    }
+
+    .product-info {
+      padding: 15px;
+    }
+
+    .product-info h3 {
+      font-size: 14px;
+      margin-bottom: 5px;
+    }
+
+    .product-info p {
+      font-size: 11px;
+      color: var(--gray);
+      min-height: 42px;
+    }
+
+    .price {
+      color: var(--dark-pink);
+      font-weight: 800;
+      font-size: 15px;
+      margin: 12px 0;
+    }
+
+    .add-button {
+      width: 100%;
+      background: var(--pink);
+      border: none;
+      color: white;
+      padding: 9px;
+      border-radius: 7px;
+      font-size: 12px;
+    }
+
+    .add-button:hover {
+      background: var(--dark-pink);
+    }
+
+    .about {
+      background: white;
+    }
+
+    .about-box {
+      background: var(--light-pink);
+      padding: 35px;
+      border-radius: 15px;
+      border-right: 5px solid var(--pink);
+    }
+
+    .about-box h3 {
+      color: var(--dark-pink);
+      font-size: 21px;
+      margin-bottom: 12px;
+    }
+
+    .about-box p {
+      color: #65545e;
+      font-size: 14px;
+    }
+
+    .reviews {
+      background: #fff3f8;
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .review-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 22px;
+    }
+
+    .review-card .stars {
+      color: #f2a52a;
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .review-card p {
+      font-size: 13px;
+      color: var(--gray);
+    }
+
+    .review-card h4 {
+      color: var(--dark-pink);
+      font-size: 14px;
+      margin-top: 15px;
+    }
+
+    .cart-section {
+      display: none;
+      background: white;
+      border: 1px solid var(--border);
+      padding: 25px;
+      border-radius: 12px;
+      margin: 30px auto;
+    }
+
+    .cart-section h2 {
+      color: var(--dark-pink);
+      margin-bottom: 15px;
+    }
+
+    .cart-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid var(--border);
+      padding: 12px 0;
+      font-size: 13px;
+    }
+
+    .remove-button {
+      border: none;
+      background: #ffe3ed;
+      color: #b52c62;
+      padding: 5px 10px;
+      border-radius: 5px;
+      font-size: 11px;
+    }
+
+    .total {
+      margin-top: 18px;
+      font-weight: 800;
+      color: var(--dark-pink);
+    }
+
+    .empty-cart {
+      color: var(--gray);
+      font-size: 13px;
+    }
+
+    .contact {
+      background: white;
+    }
+
+    .contact-box {
+      background: var(--light-pink);
+      border-radius: 15px;
+      padding: 30px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+    }
+
+    .contact-box h3 {
+      color: var(--dark-pink);
+      margin-bottom: 10px;
+    }
+
+    .contact-box p {
+      font-size: 13px;
+      color: var(--gray);
+    }
+
+    .contact-box a {
+      color: var(--dark-pink);
+    }
+
+    .social-links {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+
+    .social-links a {
+      background: white;
+      padding: 6px 13px;
+      border-radius: 7px;
+      font-size: 12px;
+    }
+
+    footer {
+      background: #8e2854;
+      color: white;
+      padding: 25px 10px;
+      text-align: center;
+      font-size: 12px;
+    }
+
+    footer strong {
+      font-size: 17px;
+    }
+
+    @media (max-width: 850px) {
+      .hero-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+      }
+
+      .hero p {
+        margin: auto;
+      }
+
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .categories {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        padding: 12px 0;
+      }
+
+      .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 13px;
+        font-size: 12px;
+      }
+
+      .review-grid,
+      .contact-box {
+        grid-template-columns: 1fr;
+      }
+
+      .feature-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+      }
+
+      .product-grid {
+        gap: 10px;
+      }
+
+      .product-image {
+        height: 135px;
+      }
+
+      .section {
+        padding: 50px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="top-bar">
+    به فروشگاه مه‌رو خوش آمدید | زیبایی، لطافت و مراقبت از شما
+  </div>
+
+  <header>
+    <div class="container navbar">
+
+      <a href="#home" class="logo">
+        مه‌رو
+        <small>MAHRO BEAUTY STORE</small>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#home">صفحه اصلی</a></li>
+        <li><a href="#categories">دسته‌بندی</a></li>
+        <li><a href="#products">محصولات</a></li>
+        <li><a href="#about">درباره ما</a></li>
+        <li><a href="#contact">تماس با ما</a></li>
+      </ul>
+
+      <button class="cart-button" onclick="toggleCart()">
+        🛍 سبد خرید (<span id="cartCount">0</span>)
+      </button>
+
+    </div>
+  </header>
+
+  <main>
+
+    <section class="hero" id="home">
+      <div class="container hero-content">
+
+        <div class="hero-text">
+          <span class="small-title">MAHRO BEAUTY STORE</span>
+
+          <h1>زیبایی از مراقبت شروع می‌شود 🌸</h1>
+
+          <p>
+            به فروشگاه مه‌رو خوش آمدید.
+            اینجا مجموعه‌ای از محصولات آرایشی، بهداشتی و مراقبتی
+            را در کنار هم قرار داده‌ایم تا انتخاب محصولات مورد علاقه‌تان
+            ساده‌تر و لذت‌بخش‌تر باشد.
+          </p>
+
+          <a href="#products" class="main-button">
+            مشاهده محصولات
+          </a>
+        </div>
+
+        <div class="hero-art">
+          <div class="beauty-circle">💄</div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <section class="features">
+      <div class="container feature-grid">
+
+        <div class="feature-item">
+          <strong>🌷 تنوع محصولات</strong>
+          انتخاب از میان محصولات متنوع
+        </div>
+
+        <div class="feature-item">
+          <strong>💗 انتخاب آگاهانه</strong>
+          معرفی و بررسی مشخصات محصولات
+        </div>
+
+        <div class="feature-item">
+          <strong>🎀 همراه شما</strong>
+          تجربه خرید ساده و دلنشین
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="container">
+
+        <div class="section-title">
+          <span>PRODUCT CATEGORIES</span>
+          <h2>دسته‌بندی محصولات</h2>
+          <p>محصول مورد علاقه خود را انتخاب کنید.</p>
+        </div>
+
+        <div class="categories">
+
+          <div class="category">
+            <span class="emoji"></span>
+            <h3>لوازم آرایشی</h3>
+          </div>
+
+          <div class="category">
+            <span class="emoji"></span>
+            <h3>مراقبت از پوست</h3>
+          </div>
+
+          <div class="category">
+            <span class="emoji"></span>
+            <h3>بهداشتی</h3>
+          </div>
+
+          <div class="category">
+            <span class="emoji"></span>
+            <h3>مراقبت از مو</h3>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+
+        <div class="section-title">
+          <span>OUR PRODUCTS</span>
+          <h2>محصولات فروشگاه</h2>
+          <p>چند نمونه از محصولات پیشنهادی مه‌رو</p>
+        </div>
+
+        <div class="product-grid">
+
+          <div class="product-card">
+            <div class="product-image">
+            </div>
+            <div class="product-info">
+              <h3>رژ لب مایع</h3>
+              <p>رژ لب با جلوه زیبا و رنگ‌بندی متنوع</p>
+              <div class="price">۲۸۰,۰۰۰ تومان</div>
+              <button class="add-button" onclick="addToCart('رژ لب مایع', 280000)">
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+            </div>
+            <div class="product-info">
+              <h3>کرم آبرسان</h3>
+              <p>محصول مراقبت از پوست برای استفاده روزانه</p>
+              <div class="price">۳۵۰,۰۰۰ تومان</div>
+              <button class="add-button" onclick="addToCart('کرم آبرسان', 350000)">
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+            </div>
+            <div class="product-info">
+              <h3>ژل شست‌وشوی صورت</h3>
+              <p>پاک‌کننده روزانه پوست صورت</p>
+              <div class="price">۲۴۰,۰۰۰ تومان</div>
+              <button class="add-button" onclick="addToCart('ژل شست‌وشوی صورت', 240000)">
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+            </div>
+            <div class="product-info">
+              <h3>بادی اسپلش</h3>
+              <p>خوشبوکننده بدن با رایحه دلنشین</p>
+              <div class="price">۳۲۰,۰۰۰ تومان</div>
+              <button class="add-button" onclick="addToCart('بادی اسپلش', 320000)">
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+            </div>
+            <div class="product-info">
+              <h3>ماسک مو</h3>
+              <p>محصول مراقبت از مو و نرم‌کننده</p>
+              <div class="price">۲۹۰,۰۰۰ تومان</div>
+              <button class="add-button" onclick="addToCart('ماسک مو', 290000)">
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+            </div>
+            <div class="product-info">
+              <h3>هایلایتر</h3>
+              <p>محصول آرایشی برای جلوه درخشان‌تر</p>
+              <div class="price">۳۱۰,۰۰۰ تومان</div>
+              <button class="add-button" onclick="addToCart('هایلایتر', 310000)">
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+            </div>
+            <div class="product-info">
+              <h3>صابون مراقبتی</h3>
+              <p>محصول بهداشتی برای استفاده روزانه</p>
+              <div class="price">۱۲۰,۰۰۰ تومان</div>
+              <button class="add-button" onclick="addToCart('صابون مراقبتی', 120000)">
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+          <div class="product-card">
+            <div class="product-image">
+            </div>
+            <div class="product-info">
+              <h3>لاک ناخن</h3>
+              <p>لاک ناخن در رنگ‌های متنوع</p>
+              <div class="price">۱۵۰,۰۰۰ تومان</div>
+              <button class="add-button" onclick="addToCart('لاک ناخن', 150000)">
+                افزودن به سبد خرید
+              </button>
+            </div>
+          </div>
+
+        </div>
+
+
+        <div class="cart-section" id="cartSection">
+          <h2>🛍 سبد خرید شما</h2>
+          <div id="cartItems"></div>
+          <div class="total" id="cartTotal"></div>
+          <button class="main-button" onclick="checkout()">
+            ثبت سفارش آزمایشی
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="container">
+
+        <div class="section-title">
+          <span>ABOUT MAHRO</span>
+          <h2>درباره فروشگاه مه‌رو</h2>
+        </div>
+
+        <div class="about-box">
+          <h3>مه‌رو؛ انتخابی برای حس خوب زیبایی</h3>
+
+          <p>
+            فروشگاه مه‌رو با مدیریت خانم رقیه عباسی،
+            با هدف معرفی و عرضه محصولات آرایشی، بهداشتی و مراقبتی
+            راه‌اندازی شده است.
+
+            <br><br>
+
+            در مه‌رو تلاش می‌کنیم محصولات متنوعی را معرفی کنیم
+            تا کاربران بتوانند با توجه به نیاز و سلیقه خود،
+            انتخاب مناسب‌تری داشته باشند.
+
+            <br><br>
+
+            توجه به سلیقه مشتری، ارائه اطلاعات محصولات و ایجاد
+            تجربه‌ای دلنشین از خرید، از اهداف اصلی فروشگاه مه‌رو است.
+          </p>
+        </div>
+
+      </div>
+    </section>
+    <section class="section reviews">
+      <div class="container">
+
+        <div class="section-title">
+          <span>CUSTOMER COMMENTS</span>
+          <h2>نظرات مشتریان</h2>
+          <p>نمونه‌ای نمایشی از بخش دیدگاه کاربران</p>
+        </div>
+
+        <div class="review-grid">
+
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              طراحی سایت خیلی زیبا و مرتب بود.
+              دسته‌بندی محصولات باعث می‌شود راحت‌تر انتخاب کنم.
+            </p>
+            <h4>مریم ـ نظر نمونه</h4>
+          </div>
+
+          <div class="review-card">
+            <div class="stars">★★★★★</div>
+            <p>
+              معرفی محصولات و نمایش قیمت‌ها خیلی خوب انجام شده.
+              ظاهر فروشگاه هم جذاب است.
+            </p>
+            <h4>سارا ـ نظر نمونه</h4>
+          </div>
+
+          <div class="review-card">
+            <div class="stars">★★★★☆</div>
+            <p>
+              تنوع محصولات و رنگ‌بندی سایت را دوست داشتم.
+              امیدوارم محصولات بیشتری اضافه شود.
+            </p>
+            <h4>نگار ـ نظر نمونه</h4>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+    <section class="section contact" id="contact">
+      <div class="container">
+
+        <div class="section-title">
+          <span>CONTACT US</span>
+          <h2>ارتباط با فروشگاه مه‌رو</h2>
+          <p>برای دریافت اطلاعات بیشتر با ما در ارتباط باشید.</p>
+        </div>
+
+        <div class="contact-box">
+
+          <div>
+            <h3>اطلاعات فروشگاه</h3>
+            <p>مدیریت: خانم رقیه عباسی</p>
+            <p>نام فروشگاه: مه‌رو</p>
+            <p>حوزه فعالیت: آرایشی، بهداشتی و مراقبتی</p>
+            <p>آدرس: تبریز مرزداران میدان بهارستان خیابان عطار جنب باشگاه سلاطین فروشگاه مه رو.</p>
+          </div>
+
+          <div>
+            <h3>شبکه‌های اجتماعی</h3>
+            <p>برای دنبال کردن فروشگاه از لینک‌های زیر استفاده کنید:</p>
+
+            <div class="social-links">
+              <a href="#" target="mahroshop">اینستاگرام</a>
+              <a href="#" target="mahroshop">تلگرام</a>
+              <a href="mailto:mahroshop@gmail.com">ایمیل</a>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <strong>مه‌رو | MAHRO</strong>
+    <p>طراحی و مدیریت: رقیه عباسی</p>
+    <p>تمام حقوق این وب‌سایت محفوظ است. © 2026</p>
+  </footer>
+
+  <script>
+    // اطلاعات سبد خرید
+    let cart = []; ی
+    function addToCart(name, price) {
+      cart.push({
+        name: name,
+        price: price
+      });
+
+      updateCart();
+
+      document.getElementById("cartSection").style.display = "block";
+
+      alert("محصول به سبد خرید اضافه شد.");
+    }
+
+    // به‌روزرسانی سبد خرید
+    function updateCart() {
+      const cartItems = document.getElementById("cartItems");
+      const cartCount = document.getElementById("cartCount");
+      const cartTotal = document.getElementById("cartTotal");
+
+      cartItems.innerHTML = "";
+
+      let total = 0;
+
+      cart.forEach(function (item, index) {
+        total += item.price;
+
+        cartItems.innerHTML +=
+          <div class="cart-item">
+            <span>${item.name}</span>
+            <span>${item.price.toLocaleString("fa-IR")} تومان</span>
+            <button class="remove-button" onclick="removeItem(${index})">
+              حذف
+            </button>
+          </div>
+          ;
+      });
+
+      cartCount.innerText = cart.length.toLocaleString("fa-IR");
+
+      cartTotal.innerText =
+        "مبلغ قابل پرداخت: " +
+        total.toLocaleString("fa-IR") +
+        " تومان";
+
+      if (cart.length === 0) {
+        cartItems.innerHTML =
+          '<p class="empty-cart">سبد خرید شما خالی است.</p>';
+        cartTotal.innerText = "";
+      }
+    }
+
+    // حذف محصول از سبد خرید
+    function removeItem(index) {
+      cart.splice(index, 1);
+      updateCart();
+    }
+
+    // نمایش یا مخفی کردن سبد خرید
+    function toggleCart() {
+      const section = document.getElementById("cartSection");
+
+      if (section.style.display === "block") {
+        section.style.display = "none";
+      } else {
+        section.style.display = "block";
+        section.scrollIntoView({ behavior: "smooth" });
+      }
+    }
+
+    function checkout() {
+      if (cart.length === 0) {
+        alert("سبد خرید شما خالی است.");
+        return;
+      }
+
+      alert(
+        "سفارش شما در این نسخه آزمایشی ثبت واقعی نمی‌شود. " +
+        "برای خرید واقعی باید سایت به سامانه پرداخت و ثبت سفارش متصل شود."
+      );
+    }
+    updateCart();
+  </script>
+
+</body>
+
+</html>
